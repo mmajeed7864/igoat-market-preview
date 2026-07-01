@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>iGoat Market Interactive Nature Concept</title>
+    <meta name="description" content="Premium interactive halal livestock marketplace concept for iGoat Market in Gilroy, California.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="iGoat Market home">
+        <img src="images/igm.png" alt="iGoat Market logo">
+        <span>
+          <strong>iGoat Market</strong>
+          <small>Gilroy halal livestock market</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#studio">Studio</a>
+        <a href="#grazing">Visualizer</a>
+        <a href="#assistant">Assistant</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="made-by">Made by Symbio AI</span>
+        <a class="header-call" href="tel:+15105869536">Call 510-586-9536</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="ambient-field" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Halal market command layer</p>
+          <h1>Choose the animal. Map the pasture. Call with confidence.</h1>
+          <p class="lead">A premium interactive concept for iGoat Market that turns livestock buying, seller review, grazing rental, and halal event planning into a guided visual experience.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#studio">Try the market studio</a>
+            <button class="btn btn-soft" id="heroAssistantButton" type="button">Ask the assistant</button>
+          </div>
+          <div class="hero-proof" aria-label="Main services">
+            <span>Buy livestock</span>
+            <span>Sell animals</span>
+            <span>Grazing rental</span>
+            <span>Eid and Aqiqah planning</span>
+          </div>
+        </div>
+
+        <div class="hero-experience" aria-label="Interactive iGoat market experience">
+          <div class="lens-shell">
+            <div class="lens-topline">
+              <span class="status-dot"></span>
+              <strong id="lensMode">Buyer route active</strong>
+              <small>Move your cursor</small>
+            </div>
+            <canvas id="marketLensCanvas" width="820" height="720" aria-label="Animated farm market map"></canvas>
+            <div class="lens-center-card">
+              <small id="lensKicker">Live request path</small>
+              <strong id="lensTitle">Goat and sheep availability</strong>
+              <span id="lensText">Customers see what to ask before calling.</span>
+            </div>
+            <div class="orbit-card card-buy">Goats</div>
+            <div class="orbit-card card-sell">Seller review</div>
+            <div class="orbit-card card-graze">Grazing</div>
+            <div class="orbit-card card-event">Halal events</div>
+          </div>
+
+          <div class="journey-dock" aria-label="Customer journey selector">
+            <button class="dock-button active" data-lens="buyer" type="button">
+              <span>01</span>
+              <strong>Buy</strong>
+              <small>Animal, quantity, pickup</small>
+            </button>
+            <button class="dock-button" data-lens="seller" type="button">
+              <span>02</span>
+              <strong>Sell</strong>
+              <small>Photos, video, review</small>
+            </button>
+            <button class="dock-button" data-lens="grazing" type="button">
+              <span>03</span>
+              <strong>Graze</strong>
+              <small>Property map, access</small>
+            </button>
+            <button class="dock-button" data-lens="halal" type="button">
+              <span>04</span>
+              <strong>Plan</strong>
+              <small>Eid, Aqiqah, events</small>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker-section" aria-label="Service highlights">
+        <div class="ticker-track">
+          <span>Goats</span>
+          <span>Sheep</span>
+          <span>Cattle</span>
+          <span>Chicken</span>
+          <span>Seller photo review</span>
+          <span>Animal rental grazing</span>
+          <span>Halal service planning</span>
+          <span>Fast phone handoff</span>
+          <span>Goats</span>
+          <span>Sheep</span>
+          <span>Cattle</span>
+          <span>Chicken</span>
+          <span>Seller photo review</span>
+          <span>Animal rental grazing</span>
+          <span>Halal service planning</span>
+          <span>Fast phone handoff</span>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-head">
+          <p class="eyebrow">What changes</p>
+          <h2>From a basic livestock site to a guided market experience.</h2>
+          <p>Most customers are not browsing for fun. They need the right animal, the right service, and the fastest trusted contact path. The page should guide them like a serious market assistant.</p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <span>01</span>
+            <h3>Visual buying</h3>
+            <p>Customers pick the livestock lane first, then the site tells them what details to have ready before they call.</p>
+          </article>
+          <article class="experience-card">
+            <span>02</span>
+            <h3>Seller intake</h3>
+            <p>Sellers get a clean path for photos, short videos, weight, age, breed if known, and pickup location.</p>
+          </article>
+          <article class="experience-card">
+            <span>03</span>
+            <h3>Grazing map</h3>
+            <p>Property owners can sketch the grazing area visually instead of trying to explain it in scattered messages.</p>
+          </article>
+          <article class="experience-card">
+            <span>04</span>
+            <h3>Halal planning</h3>
+            <p>Eid, Aqiqah, weddings, and family requests become structured call notes the iGoat team can act on.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section studio-section" id="studio">
+        <div class="section-head split-head">
+          <div>
+            <p class="eyebrow">Interactive market studio</p>
+            <h2>Tap a customer path and the whole demo changes.</h2>
+          </div>
+          <p>This is the part that should sell the redesign: it feels like a working product, not a static mockup.</p>
+        </div>
+
+        <div class="studio-shell">
+          <div class="studio-nav" role="tablist" aria-label="Market studio tabs">
+            <button class="studio-tab active" data-service="buyer" type="button">Buyer</button>
+            <button class="studio-tab" data-service="seller" type="button">Seller</button>
+            <button class="studio-tab" data-service="grazing" type="button">Grazing</button>
+            <button class="studio-tab" data-service="halal" type="button">Halal event</button>
+          </div>
+
+          <div class="studio-stage">
+            <div class="stage-media">
+              <img id="stageImage" src="images/animals2.png" alt="Livestock category preview">
+              <div class="scan-line"></div>
+              <div class="stage-badge" id="stageBadge">Live availability</div>
+            </div>
+            <div class="stage-interface">
+              <p class="eyebrow" id="stageKicker">Buyer route</p>
+              <h3 id="stageTitle">Find the right animal without guessing.</h3>
+              <p id="stageText">Customers can select the buying lane, see what details matter, and call with a clean request instead of sending scattered messages.</p>
+              <div class="stage-facts" id="stageFacts">
+                <span>Goats</span>
+                <span>Sheep</span>
+                <span>Pickup details</span>
+              </div>
+              <div class="route-console">
+                <div class="route-step done">Choose</div>
+                <div class="route-step active">Details</div>
+                <div class="route-step">Review</div>
+                <div class="route-step">Call</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section grazing-section" id="grazing">
+        <div class="section-head split-head">
+          <div>
+            <p class="eyebrow">Grazing visualizer</p>
+            <h2>Let people sketch the property before the first call.</h2>
+          </div>
+          <p>Click the field to place grazing units. Drag a placed unit to adjust it. The call summary updates live.</p>
+        </div>
+
+        <div class="grazing-lab">
+          <div class="pasture-canvas" id="pastureCanvas" aria-label="Click or drag to place grazing units">
+            <div class="pasture-grid"></div>
+            <div class="water-zone">Water</div>
+            <div class="shade-zone">Shade</div>
+            <div class="gate-zone">Gate</div>
+            <div class="route-line"></div>
+            <button class="placed-unit unit-one" type="button" aria-label="Grazing unit 1"></button>
+            <button class="placed-unit unit-two" type="button" aria-label="Grazing unit 2"></button>
+          </div>
+
+          <aside class="canvas-panel">
+            <span class="status-dot"></span>
+            <p class="eyebrow">Live grazing estimate</p>
+            <h3 id="unitCount">2 units placed</h3>
+            <p id="canvasAdvice">Start with shaded areas and a clean access path. Click anywhere on the field to add another preview unit.</p>
+            <div class="mini-metrics">
+              <span><strong id="coverageMetric">Medium</strong> coverage</span>
+              <span><strong id="routeMetric">Clean</strong> route</span>
+            </div>
+            <button class="btn btn-soft" id="clearPasture" type="button">Reset canvas</button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section planner-section" id="event">
+        <div class="section-head">
+          <p class="eyebrow">Halal event planner</p>
+          <h2>Turn Eid, Aqiqah, wedding, and family requests into clean call notes.</h2>
+        </div>
+
+        <div class="event-builder">
+          <form class="event-form">
+            <label>
+              What do you need?
+              <select id="animalType">
+                <option value="Goats">Goats</option>
+                <option value="Sheep">Sheep</option>
+                <option value="Cattle">Cattle</option>
+                <option value="Chickens">Chickens</option>
+                <option value="Grazing rental">Grazing rental</option>
+                <option value="Halal service support">Halal service support</option>
+              </select>
+            </label>
+            <label>
+              Quantity
+              <input id="quantity" type="range" min="1" max="25" value="3">
+            </label>
+            <div class="range-readout">
+              <strong id="quantityText">3 items</strong>
+              <span>Live planning</span>
+            </div>
+            <label>
+              Occasion
+              <select id="occasion">
+                <option>Family purchase</option>
+                <option>Eid planning</option>
+                <option>Aqiqah or Hakikah</option>
+                <option>Wedding or event</option>
+                <option>Property grazing</option>
+              </select>
+            </label>
+            <label>
+              Best contact path
+              <select id="contactPath">
+                <option>Phone call</option>
+                <option>WhatsApp</option>
+                <option>Email</option>
+              </select>
+            </label>
+          </form>
+
+          <div class="request-summary">
+            <div class="console-top">
+              <span class="status-dot"></span>
+              <strong>Clean request generated</strong>
+            </div>
+            <h3 id="summaryTitle">3 Goats</h3>
+            <p id="summaryCopy">Recommended path: confirm availability, ask about pickup or delivery, then finalize by phone.</p>
+            <div class="summary-steps">
+              <span class="done">Need</span>
+              <span class="active">Details</span>
+              <span>Callback</span>
+              <span>Schedule</span>
+            </div>
+            <a class="btn btn-primary" href="tel:+15105869536">Call iGoat Market</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section seller-section" id="sell">
+        <div class="section-head split-head">
+          <div>
+            <p class="eyebrow">Seller proof lane</p>
+            <h2>A serious path from photo to review to pickup.</h2>
+          </div>
+          <p>The redesign makes the seller side feel organized and trustworthy without creating a complicated app.</p>
+        </div>
+
+        <div class="seller-flow">
+          <article>
+            <span>01</span>
+            <h3>Photo packet</h3>
+            <p>Clear photos, a short walking video, approximate weight, age, breed if known, and location.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Market review</h3>
+            <p>The team checks the animal and decides whether the listing, sale, or pickup path makes sense.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Pickup discussion</h3>
+            <p>If approved, pickup or transportation can be discussed directly with the iGoat team.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section assistant-section" id="assistant">
+        <div class="section-head split-head">
+          <div>
+            <p class="eyebrow">Market assistant</p>
+            <h2>The first question gets answered before the phone rings.</h2>
+          </div>
+          <p>The assistant keeps the conversation simple: buy, sell, graze, plan, call.</p>
+        </div>
+
+        <div class="assistant-demo">
+          <div class="chat-window" aria-live="polite">
+            <div class="chat-top">
+              <span class="status-dot"></span>
+              <strong>iGoat assistant</strong>
+              <small>Online now</small>
+            </div>
+            <div id="chatMessages" class="chat-messages">
+              <p class="bot">Hi, I can help with livestock availability, seller submissions, grazing rental, or halal service questions.</p>
+            </div>
+            <div class="quick-prompts">
+              <button data-chat="buy" type="button">Buy goats</button>
+              <button data-chat="sell" type="button">Sell livestock</button>
+              <button data-chat="grazing" type="button">Grazing help</button>
+            </div>
+          </div>
+
+          <div class="contact-panel">
+            <img src="images/goat-graze.png" alt="Goats grazing in a field">
+            <div>
+              <p class="eyebrow">Direct contact</p>
+              <h3>Turn questions into calls before customers bounce.</h3>
+              <a href="tel:+15105869536">510-586-9536</a>
+              <a href="mailto:support@igoatmarket.com">support@igoatmarket.com</a>
+              <small>4520 Roop Road, Gilroy, California</small>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>iGoat Market interactive concept</strong>
+        <span>Premium halal livestock marketplace direction by Symbio AI.</span>
+      </div>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <button class="assistant-launch" id="assistantLaunch" type="button" aria-label="Open iGoat chatbot">
+      <span></span>
+      Ask iGoat
+    </button>
+
+    <aside class="assistant-widget" id="assistantWidget" aria-label="iGoat Market chatbot" aria-hidden="true">
+      <div class="assistant-head">
+        <div>
+          <span class="status-dot"></span>
+          <strong>iGoat Market Assistant</strong>
+          <small>Buy, sell, graze, or plan halal service</small>
+        </div>
+        <button id="assistantClose" type="button" aria-label="Close chatbot">Close</button>
+      </div>
+      <div class="assistant-body" id="assistantMessages">
+        <p class="bot">As-salamu alaykum. I can help with availability, seller photo review, grazing rental, halal event planning, hours, location, and the fastest way to reach the iGoat team.</p>
+      </div>
+      <div class="assistant-prompts">
+        <button data-assistant="price" type="button">Prices</button>
+        <button data-assistant="sell" type="button">Sell animal</button>
+        <button data-assistant="grazing" type="button">Grazing</button>
+        <button data-assistant="hours" type="button">Hours</button>
+      </div>
+      <form class="assistant-form" id="assistantForm">
+        <input id="assistantInput" type="text" placeholder="Ask about goats, grazing, Eid, pickup..." autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>
